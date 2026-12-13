@@ -1,0 +1,24 @@
+:root{--bg:#0d0b2b;--panel:#1b1850;--ink:#fff;--c0:#2f8cff;--c1:#ff3d55;--gold:#ffc93c}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#2b2580,var(--bg) 70%);color:var(--ink);font:1.2rem "Trebuchet MS",sans-serif;text-align:center}
+section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;padding:2vh 4vw}
+h1,h2,h3,p{margin:0}h1{font-size:3rem}
+.logo{width:8rem;height:8rem;border-radius:50%;border:8px solid var(--gold);display:grid;place-items:center;font:900 3.5rem Impact,sans-serif}
+.row{display:flex;gap:2rem;flex-wrap:wrap;justify-content:center}
+label{display:flex;flex-direction:column;gap:.5rem}
+input,button{font:inherit;color:inherit;background:var(--panel);border:2px solid #6b66c9;border-radius:.6rem;padding:.7rem 1.4rem}
+.p0{--c:var(--c0)}.p1{--c:var(--c1)}label input{border-color:var(--c)}
+button{cursor:pointer}button:disabled{opacity:.4}.big{background:var(--gold);color:#221a00;font-weight:700;border:0}
+.players{display:grid;grid-template-columns:1fr 1fr;gap:4vw;width:100%}
+.card{border:4px solid var(--c);border-radius:1.2rem;background:var(--panel);padding:1vh;opacity:.45;transition:.4s}
+.card.active{opacity:1;transform:scale(1.03);box-shadow:0 0 50px var(--c)}
+output{display:block;font:clamp(3rem,13vh,9rem) Impact,sans-serif;font-variant-numeric:tabular-nums}
+.card.danger output{color:var(--gold);animation:pulse .5s infinite alternate}
+#question{font:clamp(5rem,22vh,15rem)/1.1 Impact,sans-serif}
+#mic{opacity:.4}#mic.on{opacity:1;color:#4dffa0;animation:pulse .7s infinite alternate}
+#feedback{min-height:1.5em;font-weight:700}
+body.ok{background:#0c6b3c}body.no #question{color:var(--c1)}
+#overlay{position:fixed;inset:0;background:#0d0b2bf5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;padding:2rem}
+#big{font:clamp(4rem,20vh,12rem) Impact,sans-serif;color:var(--gold)}
+@keyframes pulse{to{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

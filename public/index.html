@@ -1,0 +1,20 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>60 Seconds Duel</title><link rel="stylesheet" href="style.css"></head><body>
+<section id="home">
+ <div class="logo">60</div><h1>Seconds Duel</h1><p>Moltiplicazioni a voce. 60 secondi a testa.</p>
+ <div class="row"><label class="p0">Giocatore 1<input id="n0" maxlength="16" value="Blu"></label><label class="p1">Giocatore 2<input id="n1" maxlength="16" value="Rosso"></label></div>
+ <div class="row"><button id="starter"></button><button id="check">Attiva il microfono</button></div>
+ <p id="status" role="status">Il microfono non è ancora pronto.</p>
+ <button id="start" class="big" disabled>INIZIA PARTITA</button>
+</section>
+<section id="game" hidden>
+ <div class="players"><div class="card p0" id="c0"><h2></h2><output></output><small></small></div><div class="card p1" id="c1"><h2></h2><output></output><small></small></div></div>
+ <h3 id="turn"></h3><div id="question"></div>
+ <div id="mic">🎤 <span></span></div><p id="feedback" role="status"></p>
+ <button id="pause">Pausa</button>
+ <div id="overlay" hidden><div id="big"></div><p id="msg"></p><div class="row"><button id="resume">Riprendi</button><button id="quit">Abbandona</button></div></div>
+</section>
+<section id="end" hidden>
+ <div class="logo">🏆</div><h1 id="winner"></h1><p id="loser"></p><div id="stats" class="row"></div>
+ <div class="row"><button id="again" class="big">Nuova partita</button><button id="back">Schermata iniziale</button></div>
+</section>
+<script type="module" src="js/main.js"></script></body></html>
